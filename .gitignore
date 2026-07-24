@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+uploaded_videos/*
+!uploaded_videos/.gitkeep
+output/**/*
+!output/**/.gitkeep
+models/*.pt
+.env
+.DS_Store
